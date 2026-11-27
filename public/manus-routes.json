@@ -1,0 +1,1 @@
+{"routes":[{"path":"/","title":"Finance Dashboard"},{"path":"/students","title":"All Students"},{"path":"/payments","title":"Payments & Advances"},{"path":"/expenses","title":"Expenses & Vendors"},{"path":"/reports","title":"Reports & Export"},{"path":"/settings","title":"Admin Settings"}]}
